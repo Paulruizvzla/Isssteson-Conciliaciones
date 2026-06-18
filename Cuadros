@@ -1,0 +1,3 @@
+Use conciliaciones
+
+select * from view_folios
